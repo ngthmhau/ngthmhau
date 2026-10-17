@@ -10,11 +10,10 @@ I am interested in **Software Testing, Web Development, and AI**. Through univer
 
 ## About Me
 
-* 🎓 Software Engineering Student
-* 🧪 Manual Testing Intern
-* 💻 Interested in Software Testing and Web Development
-* 🤖 Experience working with an AI-based drowsiness detection project
-* 🌱 Currently improving my technical and Japanese communication skills
+*  Software Engineering Student
+*  Interested in Software Testing and Web Development
+*  Experience working with an AI-based drowsiness detection project
+*  Currently improving my technical and Japanese communication skills
 * 🇻🇳 Based in Vietnam
 
 ---
@@ -23,9 +22,8 @@ I am interested in **Software Testing, Web Development, and AI**. Through univer
 
 ### Programming
 
-* Java
+* React
 * Python
-* TypeScript
 
 ### Database
 
